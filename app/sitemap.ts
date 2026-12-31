@@ -20,7 +20,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/contact",
   ];
 
-  const caseStudySlugs = ["sheen", "race-division", "irani-motohub"];
+  const caseStudySlugs = ["sheen", "race-division"];
   const insightSlugs = [
     "why-pretty-design-without-purpose-fails",
     "setting-up-google-search-console-foundations",

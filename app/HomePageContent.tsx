@@ -188,11 +188,6 @@ export default function HomePageContent() {
                   src: "/a look at work/racedivision lanind page mockup (Digital Experiences).jpeg",
                 },
                 {
-                  title: "Irani MotoHub",
-                  type: "Shopify E-Commerce Storefront",
-                  src: "/a look at work/iranimotohub shopify website mockup (Digital Experiences).jpeg",
-                },
-                {
                   title: "Join Our Tour",
                   type: "Travel & Experience Platform",
                   src: "/a look at work/join our tour website mockup.jpeg",
@@ -226,11 +221,6 @@ export default function HomePageContent() {
                   title: "Race Division",
                   type: "SEO & High-Performance Web",
                   src: "/a look at work/racedivision lanind page mockup (Digital Experiences).jpeg",
-                },
-                {
-                  title: "Irani MotoHub",
-                  type: "Shopify E-Commerce Storefront",
-                  src: "/a look at work/iranimotohub shopify website mockup (Digital Experiences).jpeg",
                 },
                 {
                   title: "Join Our Tour",

@@ -90,41 +90,12 @@ const STUDIES: Record<string, CaseStudy> = {
       { title: "Query Performance", desc: "Custom structured tags enabling higher organic click-through rates." },
     ],
   },
-  "irani-motohub": {
-    slug: "irani-motohub",
-    name: "IRANI MOTOHUB — Headless E-Commerce",
-    headline: "E-commerce storefront designed to convert & sell.",
-    objective:
-      "Irani MotoHub needed a modern e-commerce experience built on Shopify while giving the frontend greater flexibility, speed, and premium product interaction.",
-    website: "iranimotohub.in",
-    url: "https://iranimotohub.in",
-    heroImage: "/a look at work/iranimotohub shopify website mockup (Digital Experiences).jpeg",
-    galleryImages: [],
-    bullets: [
-      {
-        category: "What we did",
-        items: [
-          "Headless Shopify storefront",
-          "Custom React frontend architecture",
-          "Product & Collection UX design",
-          "SEO implementation & metadata",
-          "Performance optimization & analytics tracking",
-        ],
-      },
-    ],
-    statement: "A headless Shopify experience designed to give the brand more control over performance, experience and future growth.",
-    results: [
-      { title: "Modular Architecture", desc: "Headless content management system decoupling backend Shopify administration." },
-      { title: "Storefront Performance", desc: "Optimized storefront speeds yielding lower customer bounce rates." },
-    ],
-  },
 };
 
 export async function generateStaticParams() {
   return [
     { slug: "sheen" },
     { slug: "race-division" },
-    { slug: "irani-motohub" },
   ];
 }
 

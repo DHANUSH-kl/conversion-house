@@ -45,7 +45,6 @@ export const SERVICES = [
     images: [
       "/a look at work/sheen landing page mockup (Digital Experiences).jpeg",
       "/a look at work/racedivision lanind page mockup (Digital Experiences).jpeg",
-      "/a look at work/iranimotohub shopify website mockup (Digital Experiences).jpeg",
       "/a look at work/rewio landing page mockup (Digital Experiences).jpeg",
     ],
   },

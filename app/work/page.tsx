@@ -61,17 +61,6 @@ const CASE_STUDIES = [
     image: "/a look at work/racedivision lanind page mockup (Digital Experiences).jpeg",
     pills: ["Web Development", "SEO", "Performance"],
   },
-  {
-    slug: "irani-motohub",
-    name: "IRANI MOTOHUB — E-Commerce",
-    domain: "iranimotohub.in",
-    tag: "E-commerce storefront designed to sell.",
-    desc: "Irani MotoHub needed a modern e-commerce storefront built on Shopify while using headless technology for premium customer interactions, fast page loads, and seamless checkout journeys.",
-    website: "iranimotohub.in",
-    url: "https://iranimotohub.in",
-    image: "/a look at work/iranimotohub shopify website mockup (Digital Experiences).jpeg",
-    pills: ["E-Commerce", "Headless Shopify", "UX/UI"],
-  },
 ];
 
 export default function WorkPage() {
@@ -119,7 +108,7 @@ export default function WorkPage() {
         </div>
 
         {/* Case Studies Grid */}
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
           {CASE_STUDIES.map((cs) => (
             <div
               key={cs.slug}

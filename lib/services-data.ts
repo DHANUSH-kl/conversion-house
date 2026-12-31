@@ -179,7 +179,7 @@ export const SERVICES_DATA: Record<string, ServiceData> = {
       "Decreased cost per acquisition without increasing ad spend",
       "Frictionless mobile experience for all site visitors",
     ],
-    caseStudySlugs: ["sheen", "irani-motohub"],
+    caseStudySlugs: ["sheen"],
     faqs: [
       {
         question: "What is CRO?",
